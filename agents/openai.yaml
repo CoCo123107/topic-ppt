@@ -1,0 +1,6 @@
+interface:
+  display_name: "主题式 PPT 制作"
+  short_description: "从一个主题开始，规划大纲与逐页内容，制作可编辑的中文演示文稿"
+  default_prompt: "使用 $topic-ppt 根据我给出的主题制作演示文稿。"
+policy:
+  allow_implicit_invocation: false
